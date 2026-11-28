@@ -24,3 +24,4 @@ pnpm-debug.log*
 
 # claude code custom file
 CLAUDE.md
+design-references/
